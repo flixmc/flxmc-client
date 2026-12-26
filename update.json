@@ -1,0 +1,16 @@
+{
+  "version": "3.0.1",
+  "minSupportedVersion": "3.0.0",
+  "url": "https://github.com/flixmc/flxmc-client/releases/latest/download/flxmc-client.jar",
+  "sha256": "REPLACE_WITH_SHA256_HEX",
+  "changelog": "Catalog sync fixes, AWT/resize polish, Switch compatibility",
+  "platforms": {
+    "pc": {
+      "autoReplace": true
+    },
+    "switch": {
+      "autoReplace": false,
+      "notifyOnly": true
+    }
+  }
+}
